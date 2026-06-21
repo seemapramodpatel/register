@@ -1,0 +1,12 @@
+{
+    "description": "Laxminarayan Patel Portfolio",
+    "domain": "is-a.dev",
+    "subdomain": "laxmipatel",
+    "owner": {
+        "username": "seemapramodpatel",
+        "email": "laxmihardi191@gmail.com"
+    },
+    "record": {
+        "CNAME": "portfolio-django-production-949a.up.railway.app"
+    }
+}
